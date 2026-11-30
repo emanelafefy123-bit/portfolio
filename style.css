@@ -384,4 +384,20 @@ footer p {
     .projects-container {
         grid-template-columns: 1fr;
     }
+
 }
+
+@media (max-width: 768px) {
+  .contact-item {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #ccc;
+    border-radius: 50px;
+    padding: 12px 20px;
+    text-decoration: none;
+  }
+}
+
+
+
